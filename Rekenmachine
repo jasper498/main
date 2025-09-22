@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mijn Rekenmachine</title>
+  <style>
+    body {
+      background-color: #013220; /* Donkergroen */
+      color: white;
+      font-family: Arial;
+      text-align: center;
+      padding-top: 50px;
+    }
+    input, button {
+      font-size: 24px;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Rekenmachine</h1>
+  <input id="num1" type="number" placeholder="Getal 1">
+  <input id="num2" type="number" placeholder="Getal 2">
+  <button onclick="bereken()">+</button>
+  <p id="resultaat"></p>
+
+  <script>
+    function bereken() {
+      const a = parseFloat(document.getElementById("num1").value);
+      const b = parseFloat(document.getElementById("num2").value);
+      document.getElementById("resultaat").innerText = "Uitkomst: " + (a + b);
+    }
+  </script>
+</body>
+</html>
+
